@@ -1,0 +1,4 @@
+/cvmfs/hpcsw.umd.edu/spack-software/2023.11.20/linux-rhel8-zen2/gcc-11.3.0/openmpi-4.1.5-enhf6gmjrfwdvbhsjrnehbkk6z2jijmu/bin/mpiexec
+	libmpi.so.40 => /cvmfs/hpcsw.umd.edu/spack-software/2023.11.20/linux-rhel8-zen2/gcc-11.3.0/openmpi-4.1.5-enhf6gmjrfwdvbhsjrnehbkk6z2jijmu/lib/libmpi.so.40 (0x000014c64f4f4000)
+mpi4py.MPI .so: /home/rchepuri/miniconda3/envs/parallel_env/lib/python3.12/site-packages/mpi4py/MPI.cpython-312-x86_64-linux-gnu.so
+Valid prediction time (f=0.1): 2.000
